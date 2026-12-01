@@ -9,7 +9,6 @@ def load():
 d,h=load()
 st.title('The Anatomy of Value')
 st.caption("ACCT 3343 | QUANTITATIVE EQUITY RESEARCH")
-st.title('The Anatomy of Value')
 st.markdown("#### Beyond cheap stocks. Discover the financial strength behind sustainable value.")
 st.caption("December 2026 | Financial strength, sustainable profitability and valuation")
 
