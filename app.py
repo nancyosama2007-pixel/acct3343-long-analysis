@@ -2,13 +2,14 @@ import streamlit as st
 import pandas as pd
 from pathlib import Path
 st.set_page_config(page_title='The Anatomy of Value', page_icon='📊', layout='wide')
+ROOT = Path(__file__).parent
 @st.cache_data
 def load():
     return pd.read_csv(ROOT/'research_data.csv'),pd.read_csv(ROOT/'historical_financials.csv',parse_dates=['FiscalDate'])
 d,h=load()
 st.title('The Anatomy of Value')
 st.caption("ACCT 3343 | QUANTITATIVE EQUITY RESEARCH")
-st.title("The Anatomy of Value")
+st.title('The Anatomy of Value')
 st.markdown("#### Beyond cheap stocks. Discover the financial strength behind sustainable value.")
 st.caption("December 2026 | Financial strength, sustainable profitability and valuation")
 
