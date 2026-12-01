@@ -1,0 +1,9 @@
+Validation,Passed
+Unique securities,True
+No duplicate fiscal periods,True
+F-Score evidence bounds valid,True
+Complete F-Scores have nine tests,True
+No infinite numerical values,True
+Currency mismatches excluded from valuation,True
+Enterprise yield formula verified,True
+Normalized yield formula verified,True

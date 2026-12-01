@@ -1,0 +1,21 @@
+RankingMode,Sector,Eligible,Ranked,ValidScores,UniqueTickers,CorrectOrder
+Universe,All Sectors,422,418,True,True,True
+Universe,Communication Services,19,19,True,True,True
+Universe,Consumer Discretionary,63,63,True,True,True
+Universe,Consumer Staples,26,26,True,True,True
+Universe,Energy,23,22,True,True,True
+Universe,Health Care,50,50,True,True,True
+Universe,Industrials,126,124,True,True,True
+Universe,Information Technology,56,56,True,True,True
+Universe,Materials,27,27,True,True,True
+Universe,Utilities,32,31,True,True,True
+Sector,All Sectors,422,418,True,True,True
+Sector,Communication Services,19,19,True,True,True
+Sector,Consumer Discretionary,63,63,True,True,True
+Sector,Consumer Staples,26,26,True,True,True
+Sector,Energy,23,22,True,True,True
+Sector,Health Care,50,50,True,True,True
+Sector,Industrials,126,124,True,True,True
+Sector,Information Technology,56,56,True,True,True
+Sector,Materials,27,27,True,True,True
+Sector,Utilities,32,31,True,True,True
