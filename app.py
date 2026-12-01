@@ -1,15 +1,31 @@
 import streamlit as st
 import pandas as pd
 from pathlib import Path
-st.set_page_config(page_title='Quantitative Value',layout='wide')
-ROOT=Path(__file__).parent
+st.set_page_config(page_title='The Anatomy of Value', page_icon='📊', layout='wide')
 @st.cache_data
 def load():
     return pd.read_csv(ROOT/'research_data.csv'),pd.read_csv(ROOT/'historical_financials.csv',parse_dates=['FiscalDate'])
 d,h=load()
-st.title('Quantitative Value')
-st.caption('ACCT 3343 | Financial strength, sustainable profitability and valuation | December 2026 data snapshot')
-st.sidebar.header('Investment criteria')
+st.title('The Anatomy of Value')
+st.caption("ACCT 3343 | QUANTITATIVE EQUITY RESEARCH")
+st.title("The Anatomy of Value")
+st.markdown("#### Beyond cheap stocks. Discover the financial strength behind sustainable value.")
+st.caption("December 2026 | Financial strength, sustainable profitability and valuation")
+
+with st.expander("Research purpose and investment strategy", expanded=True):
+    st.markdown("""
+    **Central research question**
+
+    Which financially strong businesses offer attractive valuations supported by sustainable earning power?
+
+    This application investigates investment opportunities across 1,136 publicly traded securities through three complementary dimensions:
+
+    - **Financial strength:** Piotroski F-score and accounting evidence.
+    - **Sustainable quality:** Historical profitability, return on capital and margin stability.
+    - **Attractive valuation:** Enterprise yield, normalized earning power and free cash flow yield.
+
+    The objective is to identify businesses that combine financial resilience, persistent profitability and attractive valuations, rather than simply selecting the cheapest stocks.
+    """)
 mode=st.sidebar.radio('Ranking reference',['Universe','Sector'])
 sector=st.sidebar.selectbox('Sector',['All Sectors']+sorted(d.Sector.dropna().unique().tolist()))
 f=st.sidebar.slider('Minimum confirmed F-score',0,9,6)
